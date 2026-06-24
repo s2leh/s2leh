@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**s2leh/s2leh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Saleh AlGhamdi, a Computer Engineering graduate based in Saudi Arabia.
 
-Here are some ideas to get you started:
+I enjoy building intelligent systems and turning ideas into practical, real-world projects. My interests mainly revolve around AI/ML, embedded systems, and engineering design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I like working on projects that combine problem-solving, implementation, and continuous learning. If something feels challenging, I usually see it as a chance to build and improve.
+
+## Tech I Work With
+
+Python • C/C++ • SQL  
+NumPy • Pandas • Matplotlib • Seaborn • TensorFlow  
+EDA • Machine Learning • Data Visualization • Embedded Systems • IoT
+
+## Currently
+
+- Exploring AI/ML more deeply
+- Building practical engineering projects
+- Sharing my work and progress on GitHub
